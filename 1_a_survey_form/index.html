@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>survey form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description">
+      This is a survey form about your opinion on jjt's cafe, thanks for your
+      review
+    </p>
+    <hr />
+    <form id="survey-form" action="https://jjt.com">
+      <fieldset>
+        <div class="ct">
+          <label id="name-label" for="name">
+            name:
+            <input
+              id="name"
+              type="text"
+              placeholder="type in your grand name"
+              required
+            />
+          </label>
+          <label id="email-label" for="email">
+            email:
+            <input
+              id="email"
+              type="email"
+              placeholder="enter onr valid email adress"
+              required
+            />
+          </label>
+          <label id="number-label" for="number">
+            age:
+            <input
+              id="number"
+              type="number"
+              placeholder="enter your age"
+              min="12"
+              max="120"
+            />
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <!-- sex -->
+
+        <p class="des-p">sex:</p>
+        <select id="dropdown">
+          <option selected>select one</option>
+          <option>female</option>
+          <option>male</option>
+          <option>hide</option>
+        </select>
+
+        <!-- grade -->
+        <p class="des-p">how do you grade our service:</p>
+        <label class="inline"
+          >1<input name="score" value="1" type="radio" checked
+        /></label>
+        <label class="inline"
+          >2<input name="score" value="2" type="radio"
+        /></label>
+        <label class="inline"
+          >3<input name="score" value="3" type="radio"
+        /></label>
+        <label class="inline"
+          >4<input name="score" value="4" type="radio"
+        /></label>
+        <label class="inline"
+          >5<input name="score" value="5" type="radio"
+        /></label>
+
+        <!-- impression -->
+        <p class="des-p">what left you huge impression</p>
+        <label class="inline"
+          >coffee<input type="checkbox" name="coffee" value="coffee"
+        /></label>
+        <label class="inline"
+          >cake<input type="checkbox" name="cake" value="cake"
+        /></label>
+        <label class="inline"
+          >environment<input type="checkbox" name="env" value="env"
+        /></label>
+        <label class="inline"
+          >staff<input type="checkbox" name="staff" value="staff"
+        /></label>
+      </fieldset>
+
+      <fieldset>
+        <textarea placeholder="leave more comments to us"></textarea>
+      </fieldset>
+
+      <input id="submit" class="submit-bt" type="submit" value="Submit" />
+    </form>
+  </body>
+</html>

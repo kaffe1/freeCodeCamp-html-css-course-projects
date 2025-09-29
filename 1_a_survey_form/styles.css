@@ -1,0 +1,78 @@
+#title {
+  width: 100%;
+  text-align: center;
+  color: #489748;
+}
+#description {
+  text-align: center;
+  color: #336633;
+}
+
+fieldset {
+  margin-top: 20px;
+  border: none;
+  border-bottom: 1px solid #00000077;
+  padding-bottom: 20px;
+  text-align: center;
+}
+fieldset:nth-child(2) {
+  margin-top: -10px;
+}
+
+label {
+  display: block;
+  text-align: right;
+  margin: 10px 0;
+}
+
+input {
+  width: 70%;
+  /* min-width: 130px; */
+  line-height: 2em;
+}
+input[name="score"],
+input[type="checkbox"] {
+  width: unset;
+  min-width: unset;
+  margin-right: 20px;
+}
+
+.des-p {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  font-weight: bold;
+}
+
+select {
+  width: 100px;
+  height: 2em;
+}
+
+textarea {
+  width: 60%;
+  min-width: 240px;
+  max-width: 340px;
+  height: 60px;
+}
+
+.submit-bt {
+  width: 80px;
+  height: 2.5em;
+  min-width: unset;
+
+  display: block;
+  margin: 20px auto;
+}
+
+.ct {
+  /* width: auto; */
+  width: fit-content;
+  min-width: 40%;
+  text-align: right;
+  margin: 0 auto;
+  /* border: 1px solid black; */
+}
+
+.inline {
+  display: inline;
+}
